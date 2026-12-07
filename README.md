@@ -10,7 +10,7 @@ From this repository's root:
 python3 -m http.server 8001
 ```
 
-Open http://localhost:8001. Verify the embedded PDF and the direct-open and download links. Some mobile browsers prefer opening the PDF directly.
+Open http://localhost:8001. Verify the rendered preview and the PDF open, download and plain-text links at desktop and mobile widths.
 
 ## Updating the resume
 
