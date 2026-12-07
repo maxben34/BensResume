@@ -1,0 +1,36 @@
+Ben Kaplan
+(516) 639-1275  |  benkaplanpm@gmail.com  |  linkedin.com/in/benkaplanpm  |  bad.ventures
+Staff Product Manager | Enterprise Platforms & Growth
+Work Experience
+	Baton (Ryder's Technology Innovation Lab) - San Francisco, CA	Apr 2023 - Present
+Staff Product Manager | Promoted from Senior Product Manager in August 2024
+• As Baton's first PM, scaled Radius, Ryder's transportation management platform, to more than 90% of loads in Ryder's dedicated business, with 1.4M cumulative loads across 540 cost centers over roughly two years
+• Delivered efficiency-management products generating $4M in annualized cost savings, with existing capabilities projected to save $10M in 2027
+• Set product strategy for optimizing Ryder's network of operations and led quarterly product planning, goal setting and roadmapping
+• Led migration from external logistics software across four product and engineering teams, completing planned 2025 migrations on schedule
+• Introduced Baton's experimentation practice, launching its first A/B test with analytics partners across about 500 operators and helping establish post-launch learning reviews
+• Hired two PMs, managed and coached a PM to independently lead change management and enablement, and mentored product peers
+	Bad Ventures - Independent AI Product Lab	2026 - Present
+	Creator & Operator
+• Built and operate the harness and infrastructure for an autonomous venture lab using Claude and Codex
+• Enabled the lab to build ventures including Roomful, a multiplayer party game, and Blackbar, a PDF toolkit, without my intervention
+• Created the lab's control and evaluation system with scoped tools, enforced budgets, versioned prompts, real-model tests and code review
+	Mos - San Francisco, CA	Apr 2022 - Dec 2022
+	Senior Product Manager
+• Joined as Mos's first product hire, owning student banking and activation and improving day-seven account funding through changes to the new-user experience
+• Reframed and launched rewards around spending categories instead of individual merchants, broadening spending coverage and simplifying implementation with merchant category codes
+• Launched joint accounts for college students, external account funding and cash advances
+• Hired two PMs and a product designer and shaped Mos's product culture and processes
+	Zynga (Zynga Poker) - San Francisco, CA	2019 - 2022
+Senior Product Manager | Promoted from Product Manager in 2021
+• Led Leagues: World Champions, increasing poker hands per player and revenue by more than 15% in A/B testing before game-wide rollout. The design became a model for competitive features across Zynga
+• Developed payer lifecycle and pricing strategies that increased revenue by more than 10%
+• Set anti-fraud strategy and roadmap, reducing illicit currency creation and third-party sales by more than 99.9%
+• Improved Zynga's A/B testing methodology by implementing repeated re-randomization, partnering with Central Tech to bring this practice to all PMs at the company
+	Project Mayhem & Minecraft Infected	Sep 2014 - Jul 2019
+	Founder & CEO
+• Built two games and communities reaching 450,000 unique users and $150,000+ revenue in the first two years. Led two developers and 15 moderators
+Education
+	Carnegie Mellon University - Pittsburgh, PA
+Bachelor of Science in Decision Science, with Honors
+Product management internships: Blizzard Entertainment (2018), Zynga (2017)
